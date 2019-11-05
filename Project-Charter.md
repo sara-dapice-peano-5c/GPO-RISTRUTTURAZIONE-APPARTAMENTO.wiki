@@ -61,7 +61,7 @@ Descrivere gli attori principali del progetto: cliente,fornitore,utilizzatori,pr
 # _E) AMBITO DI PROGETTO_
 L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
 
-La parte più importante della definizione dell'ambito e' la Work Breakdown Structure, in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremità (foglie) sono tutte le attivita' del progetto.
+La parte più importante della definizione dell'ambito e' la [Work Breakdown Structure (WBS)](https://github.com/sara-dapice-peano-5c/GPO-RISTRUTTURAZIONE-APPARTAMENTO.wiki.git), in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremità (foglie) sono tutte le attivita' del progetto.
 ***
 
 
