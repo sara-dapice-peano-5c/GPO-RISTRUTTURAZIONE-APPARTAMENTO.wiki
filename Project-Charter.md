@@ -64,6 +64,7 @@ L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e 
 La parte più importante della definizione dell'ambito e' la [Work Breakdown Structure (WBS)](https://github.com/sara-dapice-peano-5c/GPO-RISTRUTTURAZIONE-APPARTAMENTO.wiki.git), in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremità (foglie) sono tutte le attivita' del progetto.
 ***
 
+![Cattura](https://user-images.githubusercontent.com/56298613/68379025-6497c900-014d-11ea-9eae-69b2d7b87e06.PNG)
 
 
 
