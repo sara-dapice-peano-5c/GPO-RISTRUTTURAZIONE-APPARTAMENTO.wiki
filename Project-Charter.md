@@ -93,7 +93,7 @@ Predisposizione di un gantt di progetto iniziale necessario sopratutto per defin
 # _H) PIANO DEI COSTI_
 
 
-Avendo chiaro ciò che dovrà essere svolto si può fare una stima dei costi che viene eseguita con la somma totale dei costi delle varie attività al fine di costituire un preventivo del progetto. Bisognerà anche tenere conto degli eventuali imprevisti che potrebbero causare un aumento dei costi, di conseguenza sarà necessario avere una riserva per poter rimediare ad essi e non ritrovarsi a corto. Dunque viene definito un piano dei costi iniziali basato sopratutto sulle diverse tipologie di costo e non sulle attività come budget di progetto del piano.
+Avendo chiaro ciò che dovrà essere svolto si può fare una stima dei costi che viene eseguita attraverso la somma totale dei costi delle varie attività al fine di costituire un preventivo del progetto. Bisognerà anche tenere conto degli eventuali imprevisti che potrebbero causare un aumento dei costi, di conseguenza sarà necessario avere una riserva per poter rimediare ad essi e non ritrovarsi a corto. Dunque viene definito un piano dei costi iniziali basato sopratutto sulle diverse tipologie di costo e non sulle attività come budget di progetto del piano.
 
 ***
 * Consultando l'architetto Franceschetti, possiamo stimare che il costo per la planimetria aggiornata in base alle nostre esigenze sia intorno ai 3.500€;
