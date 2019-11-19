@@ -7,22 +7,23 @@ PROJECT CHARTER - RISTRUTTURAZIONE APPARTAMENTO
 # _A) BREVE DESCRIZIONE DELL'IDEA_
 Breve descrizione dell'idea che ha generato il progetto.
 ***
-Siamo entrate in un nuovo capitolo della nostra vita: ci trasferiremo a Roma lontano dalle nostre famiglie. Abbiamo acquistato un appartamento nel centro della città in modo da non avere problemi con gli spostamenti, ma l'appartamento è da ristrutturare completamente perchè è in condizioni pessime. Noi vorremmo che l'appartamento fosse **_accogliente_** e adatto agli stili di vita di entrambe.
 
-Non e' molto grande ma vorremmo che ci fossero _**due stanze da letto**_, in modo tale da avere entrambe i nostri spazi privati, e _**due bagni**_ poichè avendo entrambe gli stessi orari di lezione potremmo gestire meglio il nostro tempo.
+La nostra vita sta per cambiare: ci trasferiremo a Roma prendendo una grande responsabilità, vivere da sole. Abbiamo acquistato un appartamento situato nel centro di Roma in modo da avere tutte le comodità a portata di "piedi". La pecca dell'alloggio è la condizione pessima in cui si trova: è da ristrutturare completamente in modo da renderlo accogliente e adatto agli stili di vita di entrambe.
 
-Ci piacerebbe avere una _**stanza**_ dedicata allo _**studio**_ dove poter studiare in piena tranquillità.
+
+Vorremmo organizzarlo in modo da avere due camere da letto che ci permettano di avere entrambe i nostri spazi privati, e due bagni poichè avendo gli stessi orari di lezione sarebbe scomodo utilizzarne uno contemporaneamente. Sarà utile avere una stanza dedicata allo studio dove poter studiare in tranquillità.
+
 ***
 # _B) BENEFICI ATTESI DALLA SUA REALIZZAZIONE_
 
 Descrizione dei motivi che spingono a intraprendere l'iniziativa. E' necessario, se possibile, quantificare i benefici, anche per i progetti più astratti. I valori permettono agli altri attori di dare il giusto supporto al committente, a volte se non si riesce a quantificare gli obbiettivi vuol dire che l'idea è ancora non è pronta.
 
 ***
-* Respirare un aria fresca e giovanile
+* Avere un ambiente idoneo a due ragazze giovani.
 * Avere spazio personale per entrambe (es. camere da letto, bagni..)
 * Ambienti luminosi
 * Cucina con doppio lavello
-* Stanza studio con libreria
+* Stanza studio con libreria e due scrivanie
 * Avere diversi armadi per l'abbigliamento
 ***
 # _C) OBIETTIVI DEL PROGETTO_
@@ -40,9 +41,9 @@ Descrizione del obiettivi evidenziando cosa occorre ottenere a fine progetto (sc
 ***
 * 2 camere da letto
 * 2 bagni
-* Stanza studio che possa ospitare libreria
+* Stanza studio che possa ospitare libreria e due scrivanie
 * N.2 armadio per camera mia
-* N.2 armadio per camera di sara
+* N.2 armadio per camera di GTaia
 * Rimodernazione dell'impianto elettrico
 * Il progetto di ristrutturazione dovrà essere finito entro _**6 mesi**_, che corrisponde alla data del trasloco.
 
@@ -75,7 +76,8 @@ Definizione dei rischi di progetto sulla base della raccolta delle informazioni 
 ***
 I seguenti punti sono i probabili rischi che potrei incontrare:
 
-* A seguito di incidenti lavorativi o imprevisti potrebbero aumentare i costi ed allungare i tempi
+* I costi potrebbero aumentare a causa di incidenti lavorativi
+* I tempi di ristrutturazione potrebbero allungarsi a causa di incidenti lavorativi
 * Aggiunta di una o più attori nell'elenco degli stakeholders
 * Allungare i tempi a seguito del ritardo dei permessi
 * Identificazione di un problema in ritardo
@@ -89,6 +91,9 @@ Predisposizione di un gantt di progetto iniziale necessario sopratutto per defin
 ***
 ***
 # _H) PIANO DEI COSTI_
+
+
+Avendo chiaro ciò che dovrà essere svolto si può fare una stima dei costi che viene eseguita con la somma totale dei costi delle varie attività al fine di costituire un preventivo del progetto. Bisognerà anche tenere conto degli eventuali imprevisti che potrebbero causare un aumento dei
 Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una _**stima dei costi**_ delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una _**riserva**_ per gli imprevisti e per le attività a cui non ho pensato. Dunque viene definito un piano dei costi iniziali basato sopratutto sulle diverse tipologie di costo e non sulle attività come budget di progetto del piano.
 ***
 * Consultando l'architetto Franceschetti, posso stimare che il costo per la planimetria aggiornata in base alle mie esigenze sia intorno ai 3.500€;
