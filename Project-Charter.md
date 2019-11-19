@@ -93,10 +93,10 @@ Predisposizione di un gantt di progetto iniziale necessario sopratutto per defin
 # _H) PIANO DEI COSTI_
 
 
-Avendo chiaro ciò che dovrà essere svolto si può fare una stima dei costi che viene eseguita con la somma totale dei costi delle varie attività al fine di costituire un preventivo del progetto. Bisognerà anche tenere conto degli eventuali imprevisti che potrebbero causare un aumento dei
-Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una _**stima dei costi**_ delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una _**riserva**_ per gli imprevisti e per le attività a cui non ho pensato. Dunque viene definito un piano dei costi iniziali basato sopratutto sulle diverse tipologie di costo e non sulle attività come budget di progetto del piano.
+Avendo chiaro ciò che dovrà essere svolto si può fare una stima dei costi che viene eseguita con la somma totale dei costi delle varie attività al fine di costituire un preventivo del progetto. Bisognerà anche tenere conto degli eventuali imprevisti che potrebbero causare un aumento dei costi, di conseguenza sarà necessario avere una riserva per poter rimediare ad essi e non ritrovarsi a corto. Dunque viene definito un piano dei costi iniziali basato sopratutto sulle diverse tipologie di costo e non sulle attività come budget di progetto del piano.
+
 ***
-* Consultando l'architetto Franceschetti, posso stimare che il costo per la planimetria aggiornata in base alle mie esigenze sia intorno ai 3.500€;
+* Consultando l'architetto Franceschetti, possiamo stimare che il costo per la planimetria aggiornata in base alle mie esigenze sia intorno ai 3.500€;
 * Dopo varie ricerche posso affermare che la rimodernazione dell'impianto elettrico ha un costo medio di 2.000€;
 * Chiedendo un preventivo all'Impresa Edile Roma S.r.l, il costo medio di una ristrutturazione è 30'000€
 * La creazione della stanza dedicata allo studio con biblioteca potrebbe costarmi 2'000€;
