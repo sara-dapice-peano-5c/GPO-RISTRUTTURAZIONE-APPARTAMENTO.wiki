@@ -15,11 +15,8 @@ Una struttura ad albero rovesciato che rappresenta come un progetto possa essere
 ***
 * _**IL PROBLEMA:**_
 
-Realizzare un progetto complesso presenta la difficoltà della sua gestione in modo corretto. Le sue dimensioni e la moltitudine delle sue parti possono creare confusione e un senso di non sapere da dove iniziare.
+La realizzazione di un progetto complesso comporta di conseguenza una complessa gestione affinchè vada tutto bene. Più è complesso più si rischia di perdersi nei passaggi o di non saper come comportarsi. Per gestirlo meglio la soluzione è scomporre il problema in un insieme di problemi risolvibili più semplicemente, ma se ciò non fosse abbastanza possono essere scomposti in ancora sotto-problemi fino al punto di renderli risolvibili facilmente
 
-In questi casi aiuta scomporre il problema in un insieme di problemi più semplici.
-
-Nel caso questi problemi più semplici risultino ancora troppo complicati, si può applicare lo stesso principio e scomporli a loro volta in sotto-problemi più semplici, e ripetere questo processo di scomposizione fino a quando i problemi ultimi siano di dimensioni tali che e' possibile affrontare.
 ***
 * _**COME SI REALIZZA:**_
 
