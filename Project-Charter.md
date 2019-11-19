@@ -96,8 +96,8 @@ Predisposizione di un gantt di progetto iniziale necessario sopratutto per defin
 Avendo chiaro ciò che dovrà essere svolto si può fare una stima dei costi che viene eseguita con la somma totale dei costi delle varie attività al fine di costituire un preventivo del progetto. Bisognerà anche tenere conto degli eventuali imprevisti che potrebbero causare un aumento dei costi, di conseguenza sarà necessario avere una riserva per poter rimediare ad essi e non ritrovarsi a corto. Dunque viene definito un piano dei costi iniziali basato sopratutto sulle diverse tipologie di costo e non sulle attività come budget di progetto del piano.
 
 ***
-* Consultando l'architetto Franceschetti, possiamo stimare che il costo per la planimetria aggiornata in base alle mie esigenze sia intorno ai 3.500€;
-* Dopo varie ricerche posso affermare che la rimodernazione dell'impianto elettrico ha un costo medio di 2.000€;
+* Consultando l'architetto Franceschetti, possiamo stimare che il costo per la planimetria aggiornata in base alle nostre esigenze sia intorno ai 3.500€;
+* Dopo varie ricerche possiamo affermare che la rimodernazione dell'impianto elettrico ha un costo medio di 2.000€;
 * Chiedendo un preventivo all'Impresa Edile Roma S.r.l, il costo medio di una ristrutturazione è 30'000€
 * La creazione della stanza dedicata allo studio con biblioteca potrebbe costarmi 2'000€;
 * La creazione di due bagni e di due camere da letto con le specifiche caratteristiche, dovrebbe costare mediamente intorno ai 12'500€
@@ -107,7 +107,8 @@ Avendo chiaro ciò che dovrà essere svolto si può fare una stima dei costi che
 In totale le spese stimate saranno di 55'000€.
 ***
 # _I) PROCEDURE DI VERIFICA DELL'AVANZAMENTO DEI LAVORI_
-Vengono definite le modalità generali di verifica dello stato di avanzamento dei lavori del progetto e contestualmente delle modalità di comunicazione tra gli attori. Si definiscono la tipologia e la frequenza degli incontri di monitoraggio e le modalità di trasmissione delle informazioni (definizione dei report).
+Per un buon progetto bisogna assicurarsi durante lo svolgimento che tutto stia venendo come previsto al fine di evitare imprevisti e errori a catena.Si definiscono la tipologia e la frequenza degli incontri di monitoraggio e le modalità di trasmissione delle informazioni (definizione dei report).
+
 ***
 Si identificano le seguenti MILE STONE:
 
